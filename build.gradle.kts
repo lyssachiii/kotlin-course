@@ -19,3 +19,8 @@ tasks.test {
 kotlin {
     jvmToolchain(21)
 }
+
+
+dependencies {
+    implementation("com.google.code.gson:gson:2.10.1")
+}
