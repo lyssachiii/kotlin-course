@@ -1,4 +1,4 @@
-package ru.stimmax.ru.stimmax.lessons.lesson29.homework
+package ru.stimmax.lessons.lesson29.homework
 
 import com.google.gson.Gson
 import com.google.gson.GsonBuilder
